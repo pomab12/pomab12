@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**pomab12/pomab12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+# Hi there, I'm Hailemichael Assefa 👋
+
+I’m a passionate developer with an interest in building clean, efficient, and scalable solutions.  
+I enjoy learning new technologies and continuously improving my skills.
+
+## 🚀 About Me
+- 💻 Focused on software development and problem-solving  
+- 🌱 Currently learning and exploring new tools and frameworks  
+- 🤝 Open to collaboration and knowledge sharing  
+
+## 🛠️ Skills & Technologies
+- Programming Languages:  Python, JavaScript
+- Frameworks & Tools: React, Node.js, Git
+- Databases:  MySQL, MongoDB
+
+## 📌 Projects
+Here you’ll find repositories showcasing:
+- Practice projects
+- Personal experiments
+- Learning-focused implementations
+
+## 📫 Contact
+- GitHub: https://github.com/pomab12
+- Email: assefadagin277@gmail.com
+
+---
+⭐ Feel free to explore my repositories and connect with me!
