@@ -25,7 +25,7 @@ Here you’ll find repositories showcasing:
 
 ## 📫 Contact
 - GitHub: https://github.com/pomab12
-- Email: assefadagin277@gmail.com
+- Email: assefadagim277@gmail.com
 
 ---
 ⭐ Feel free to explore my repositories and connect with me!
